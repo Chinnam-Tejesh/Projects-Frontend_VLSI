@@ -6,8 +6,15 @@ SRAM is used in almost all applications in the modren world. And is core compone
 SRAM is choosed over DRAM (its counterpart, Dynamic RAM) where performance is critical (compramising on power and area) than area and cost.
 
 # Milestones
-- [x] Parallel Interface SRAM [PISRAM](Design_src/PISRAM.sv)
-- [ ] Minimal Interface SRAM [MISRAM](Design_src/MISRAM.sv)
+- Parallel Interface SRAM [PISRAM](Design_src/PISRAM.sv)
+    - [x] Design
+    - [ ] Verify
+- Minimal Interface SRAM [MISRAM](Design_src/MISRAM.sv)
+    - [ ] Design
+    - [ ] Verify
+- General Interface SRAM [GeneralSRAM](Design_src/GeneralSRAM.sv)
+    - [ ] Design
+    - [ ] Verify
 
 # Docs
 
@@ -16,3 +23,5 @@ Block diagram of PISRAM interface.
 ![PISRAM Diagram](docs/PISRAM_interface.jpg)
 
 ## Minimal Interface SRAM
+
+## General Interface SRAM 

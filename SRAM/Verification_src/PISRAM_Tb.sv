@@ -26,5 +26,18 @@
 `timescale 1ns / 1ps
 
 module PISRAM_Tb ();
+  // Declarations
+  logic clk;
+
+  // Design instantiation
+
+
+  // Clock 
+  initial begin
+    clk = 0;
+    forever #10 clk = ~clk;
+  end
+
+  // 
 
 endmodule

@@ -22,7 +22,7 @@ module PISRAM #(
     parameter int unsigned RAM_SIZE  = 256
 ) (
     input clk_i,  // System Clock 
-    arst_i,  // Reset (flush) Output ports (always_ff) - asynchronous 
+    arstn_i,  // Reset (flush) Output ports (always_ff) - asynchronous 
 
     input data_out_en_i,  // Enable data out lines for external read operation (read en) 
     data_in_en_i,  // Enable data in lines for internal write operation (write en)
@@ -45,14 +45,14 @@ module PISRAM #(
 
   logic [BIT_WIDTH - 1 : 0] storage[0 : RAM_SIZE - 1];  // the storage
 
-  always_ff @(posedge clk_i or negedge arst_i) begin
-    if (!arst_i) begin : reset_TBC1
+  always_ff @(posedge clk_i or negedge arstn_i) begin
+    if (!arstn_i) begin : reset_TBC1
       data_readOp_o <= 0;
       invalidOp_o   <= 1'b0;
     end else begin
       data_readOp_o <= 0;  // Default value of data_readOp_o
       invalidOp_o   <= 0;  // Default value of invalidOp_o
-      case ({
+      priority case ({
         data_out_en_i, data_in_en_i
       })
         2'b10: begin : read_Operation_TBC2
