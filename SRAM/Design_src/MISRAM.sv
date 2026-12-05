@@ -9,7 +9,7 @@
 ################################################################################
 # Note:
 #
-# !!! After a read the dataLines_io should left alone for 1 cycle !!!
+# !!! During the read, dataLines_io should be unchanged for 1 cycle !!!
 #
 ################################################################################
 */
