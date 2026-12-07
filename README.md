@@ -21,8 +21,11 @@ list of my projects
 
 | **Name of the Project** | **Project tags** | **Link** |
 | --- | --- | --- |
-| 2) SRAM | - seq <br> -sync <br> - param | [SRAM Project](SRAM/README.md) |
+| 3) MS | - seq <br> - sync <br> - param | [Memory_Sequencer](Memory_Sequencer/README.md) |
+| 2) SRAM | - seq <br> - sync <br> - param | [SRAM Project](SRAM/README.md) |
 | 1) UART | - seq <br> - async <br> - param | [UART Project](UART/README.md) |
+
+Note: projects of advanced / complex sub circuits (units, PoV unit tests) are by default synchronous for sequencial and combi for combinational.
 
 ## tags and their abbreviations
 - Project tags
