@@ -1,15 +1,13 @@
 /*
 ################################################################################
 # -PARENT NAME: None
-# -MODULE NAME: MISRAM.sv
-# -FILE CREATED: 9-Oct-2026
+# -MODULE NAME: GeneralSRAM.sv
+# -FILE CREATED: 5-Dec-2026
 # -FILE REVISED [DATE]: see commit history
 # -DESCRIPTION: (Parallel Interfaced) SRAM
 #
 ################################################################################
 # Note:
-#
-# !!! After a read the dataLines_io should left alone for 1 cycle !!!
 #
 ################################################################################
 */

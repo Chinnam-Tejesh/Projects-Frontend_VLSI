@@ -7,13 +7,13 @@ An instance of UART in an system have an Transmitter TX and Reciver RX modules, 
 ---
 
 ## Modules / Sub-Projects
-- Tx module
-- Rx module
+- 8N1 UART
+- Variable Packet Size UART
 
 ---
 ---
 
 ## Docs
-### Tx module
+### 8N1 UART
 
-### Rx module
+### Variable Packet Size UART
